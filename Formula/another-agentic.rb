@@ -3,18 +3,18 @@ class AnotherAgentic < Formula
   homepage "https://github.com/vymalo/another-agentic-system"
   depends_on :linux
   on_intel do
-    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.10.0/another-agentic_0.10.0_linux_x64.AppImage", using: :nounzip
-    sha256 "2e680413a69012b08479e989dc86a23f62f67f931ac33b91ad33b131595b1fa1"
+    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.80.1/another-agentic_0.80.1_linux_x64.AppImage", using: :nounzip
+    sha256 "87ec60db04cf7d043f7f3546a08367ec3f596587982c4d766dec86485e346c8d"
   end
 
   on_arm do
-    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.10.0/another-agentic_0.10.0_linux_arm64.AppImage", using: :nounzip
-    sha256 "0ac01d8ae5aab67719e8060c511846e90320b25c2142478c8dc55a5717861427"
+    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.80.1/another-agentic_0.80.1_linux_arm64.AppImage", using: :nounzip
+    sha256 "79c16ca23a41fbf646c8489319072e213b267429eaa46e94e11496a4b37e0efb"
   end
   license any_of: ["MIT", "Apache-2.0"]
 
   def install
-    bin.install Dir["another-agentic_0.10.0_linux_*.AppImage"].first => "another-agentic"
+    bin.install Dir["another-agentic_0.80.1_linux_*.AppImage"].first => "another-agentic"
     chmod 0755, bin/"another-agentic"
   end
 end
