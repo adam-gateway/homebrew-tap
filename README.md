@@ -33,7 +33,7 @@ Command-line programs for Linux and macOS, arm64 and x86_64, from [GitHub Releas
 <!-- cli-packages:begin -->
 | Formula | Install | What it is |
 |---|---|---|
-| adam-agent | `brew install vymalo/tap/adam-agent` | Serve an agent folder over A2A: one binary, SQLite on a laptop; [another-adam-rs](https://github.com/vymalo/another-adam-rs) |
+| adam-agent | `brew install vymalo/tap/adam-agent` | Serve an agent folder over A2A: one binary, SQLite on a laptop; [another-adam-rs](https://github.com/adam-gateway/adam-rs) |
 <!-- cli-packages:end -->
 
 ## Upgrade

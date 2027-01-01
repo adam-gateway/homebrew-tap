@@ -1,30 +1,30 @@
 class AdamAgent < Formula
   desc "Serve an agent folder over A2A: one binary, SQLite on a laptop"
-  homepage "https://github.com/vymalo/another-adam-rs"
-  version "0.57.0"
+  homepage "https://github.com/adam-gateway/adam-rs"
+  version "0.60.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.57.0/adam-agent_0.57.0_darwin_arm64.tar.gz"
-      sha256 "6dd7a5616285ee1353a372ef6e244d31e02db04101e96f4dc5d832e535c1cc71"
+      url "https://github.com/adam-gateway/adam-rs/releases/download/v0.60.0/adam-agent_0.60.0_darwin_arm64.tar.gz"
+      sha256 "531bb5bf1649830b8c72abf465f450091faf3aacbab67fa6e069e5e61857c71d"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.57.0/adam-agent_0.57.0_darwin_amd64.tar.gz"
-      sha256 "049e15bc2affa0744da13a3b8847ade588d49a02c50ac1d401d51dbde9ce4672"
+      url "https://github.com/adam-gateway/adam-rs/releases/download/v0.60.0/adam-agent_0.60.0_darwin_amd64.tar.gz"
+      sha256 "86980eecf87f1f071479070de7fbeb85f8b241e592e0a768521644ef5a7eab94"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.57.0/adam-agent_0.57.0_linux_arm64.tar.gz"
-      sha256 "c98000640b957ab24e0a0bd4f30b8d8322bf4875d04f8d6496978cd94140f550"
+      url "https://github.com/adam-gateway/adam-rs/releases/download/v0.60.0/adam-agent_0.60.0_linux_arm64.tar.gz"
+      sha256 "7bf9a548e0b738864958ad0b7f31397c9b7a07cb90739f6018c4bb6b538ae119"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.57.0/adam-agent_0.57.0_linux_amd64.tar.gz"
-      sha256 "2f4f279487574400a886e81f1518c118af19919da5474c046cebdbe246dc2de7"
+      url "https://github.com/adam-gateway/adam-rs/releases/download/v0.60.0/adam-agent_0.60.0_linux_amd64.tar.gz"
+      sha256 "39343fdf2f61021d5f205b63648de591838d7f82d2cc98e3cf037809bd2e47ef"
     end
   end
 
