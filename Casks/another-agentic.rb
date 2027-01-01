@@ -1,19 +1,19 @@
 cask "another-agentic" do
-  version "0.80.1"
+  version "0.83.0"
 
   on_arm do
-    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.80.1/another-agentic_0.80.1_macos_arm64.dmg"
-    sha256 "6254d5ca8c16a3e240701f1ca9a481e546f7626979adeab1ce86a0a096feeb9b"
+    url "https://github.com/adam-gateway/adam-system/releases/download/v0.83.0/another-agentic_0.83.0_macos_arm64.dmg"
+    sha256 "abe7d5366b714d77365387316b3db71a73001a5b6f07288c0797fadb2eb9355e"
   end
 
   on_intel do
-    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.80.1/another-agentic_0.80.1_macos_x64.dmg"
-    sha256 "2755616c23f767a774639619402529bd2592c596ce222d7e6c89b2cfb3379d43"
+    url "https://github.com/adam-gateway/adam-system/releases/download/v0.83.0/another-agentic_0.83.0_macos_x64.dmg"
+    sha256 "1a2765cfd5fcb15de093362f36cfcea854e29821a01cc2ed560e9f5c1dc2dd74"
   end
 
   name "another-agentic"
   desc "Desktop chat for another-agentic-system"
-  homepage "https://github.com/vymalo/another-agentic-system"
+  homepage "https://github.com/adam-gateway/adam-system"
 
   app "another-agentic.app"
 end
