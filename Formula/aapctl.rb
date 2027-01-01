@@ -1,30 +1,30 @@
 class Aapctl < Formula
   desc "Command line of another-agentic-platform"
-  homepage "https://github.com/vymalo/another-agentic-platform"
-  version "0.27.1"
+  homepage "https://github.com/adam-gateway/adam-platform"
+  version "0.33.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.27.1/aapctl_0.27.1_darwin_arm64.tar.gz"
-      sha256 "eef5ed5ade9563e79fffd9b632554ae069df9dd577abd9598d6c54e3570b7e34"
+      url "https://github.com/adam-gateway/adam-platform/releases/download/v0.33.0/aapctl_0.33.0_darwin_arm64.tar.gz"
+      sha256 "6ea6c5649c53d3d081b323df588f792b46d1d3e306830a9b9db425aa1fbdba06"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.27.1/aapctl_0.27.1_darwin_x86_64.tar.gz"
-      sha256 "70e02ce82297c974c0adcc54b334c347385d643f584b970ab65fcce172903ab8"
+      url "https://github.com/adam-gateway/adam-platform/releases/download/v0.33.0/aapctl_0.33.0_darwin_x86_64.tar.gz"
+      sha256 "07030f294b77ca7f512dbfa5fcd049f7d962ebad6f15c1119a963a4cd2331ea8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.27.1/aapctl_0.27.1_linux_aarch64.tar.gz"
-      sha256 "82f4417879720632d0aecddb135d9dcf5c3a90e08d2fb0a3d6c0e5507a93600a"
+      url "https://github.com/adam-gateway/adam-platform/releases/download/v0.33.0/aapctl_0.33.0_linux_aarch64.tar.gz"
+      sha256 "5bd616e8ec4576f074a92630c244a9774744b2ee2732ef40a95f1a84069add54"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.27.1/aapctl_0.27.1_linux_x86_64.tar.gz"
-      sha256 "85973b33b5433b621f45496cba14bddfa756384370746cee1cd79b7741b72317"
+      url "https://github.com/adam-gateway/adam-platform/releases/download/v0.33.0/aapctl_0.33.0_linux_x86_64.tar.gz"
+      sha256 "310f59c1c2c1b40cd87539d8c4bf54a640558baaefb3813476603265ed2e2918"
     end
   end
 
